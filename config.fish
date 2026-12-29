@@ -44,6 +44,15 @@ if status is-interactive
 end
 
 
+# Run Emacs from its app bundle so macOS treats it as a real app (Cmd-Tab, Dock).
+set -g emacs_bin emacs
+if test -x $HOME/.nix-profile/Applications/Emacs.app/Contents/MacOS/Emacs
+    set emacs_bin $HOME/.nix-profile/Applications/Emacs.app/Contents/MacOS/Emacs
+    function emacs
+        command $emacs_bin $argv
+    end
+end
+
 function run_emacs_daemon
     emacs --daemon
 end
@@ -77,7 +86,8 @@ function emacs_gui
     if test (count $argv) -gt 0
         set DIR $argv[1]
     end
-    emacs $DIR &
+    # fish can't background a function, so call the binary directly.
+    $emacs_bin $DIR &
 end
 
 

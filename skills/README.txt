@@ -50,3 +50,6 @@ description: Does X when Y happens. Use for Z tasks.
 
 - **uv**: An extremely fast Python package and project manager.
   - Source: https://github.com/astral-sh/claude-code-plugins (Astral)
+
+- **socratic-tutor**: Structured Socratic tutoring to mastery (diagnostic, skill map, spaced review).
+  - Source: https://github.com/janestreet/agent_skills/tree/master/socratic-tutor (Jane Street)

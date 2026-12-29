@@ -10,8 +10,9 @@ if ! command -v nix-env >/dev/null 2>&1; then
     exit 1
 fi
 
-if ! nix-channel --list | awk '{print $1}' | grep -qx "$CHANNEL_NAME"; then
-    echo "Adding $CHANNEL_NAME channel: $CHANNEL_URL"
+CURRENT_CHANNEL_URL=$(nix-channel --list | awk -v name="$CHANNEL_NAME" '$1 == name { print $2 }')
+if [ "$CURRENT_CHANNEL_URL" != "$CHANNEL_URL" ]; then
+    echo "Setting $CHANNEL_NAME channel: $CHANNEL_URL"
     nix-channel --add "$CHANNEL_URL" "$CHANNEL_NAME"
 fi
 

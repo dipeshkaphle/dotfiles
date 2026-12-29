@@ -1,0 +1,6 @@
+{
+  "name": "review-notes",
+  "version": "0.1.0",
+  "description": "Manage review notes (~/.review-notes): load one into the prompt, show editor shortcuts, delete",
+  "types": "./types/index.d.ts"
+}

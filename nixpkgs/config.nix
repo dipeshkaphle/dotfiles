@@ -50,7 +50,7 @@ in
 				fzf
 				ripgrep
 				bat
-				emacs30
+				emacs
 				cmake
 				ninja
 				ranger
@@ -58,7 +58,7 @@ in
                 glib
                 # lean4
                 elan
-                fstar
+                # fstar
                 opam
                 rustup
                 gh
@@ -103,12 +103,10 @@ in
                 # tuicr (used for pi reviewing)
                 tesseract
                 duckdb
-                sioyek
-				# (coq.withPackages (ps: with ps; [ stdlib coq-lsp coqutil vsrocq-language-server]))
+                # sioyek
                 d2
                 go
 			] ++ linux_only_packages ++ mac_only_packages;
           };
 	};
 }
-

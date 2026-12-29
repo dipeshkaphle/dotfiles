@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lean WP and vcgen"
+  short_description: "Design WP semantics, specs, and vcgen proofs in Lean"
+  default_prompt: "Use $lean-wp-vcgen to design a sound WP interpretation and specs that produce clear verification conditions."

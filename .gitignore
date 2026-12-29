@@ -3,3 +3,6 @@ secrets.fish
 
 # Pi extensions
 pi/agent/extensions/**/node_modules/
+
+# Paseo plugins
+paseo/plugins/**/node_modules/
